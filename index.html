@@ -1,0 +1,1317 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <title>Анастасия – Business Analyst</title>
+  <link rel="icon" href="favicon.png" type="image/png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+ <header class="topbar">
+  <!-- Десктопная навигация (видна только на ноутбуках/ПК) -->
+  <nav class="topnav" aria-label="Главное меню (десктоп)">
+    <a class="topnav__link" href="#about">Обо мне</a>
+    <a class="topnav__link" href="#work">Что делаю</a>
+    <a class="topnav__link" href="#chaos">Хаос → Порядок</a>
+    <a class="topnav__link" href="#cases">Кейсы</a>
+    <a class="topnav__link" href="#garland">Мои будни</a>
+    <a class="topnav__link" href="#contact">Контакты</a>
+  </nav>
+
+  <!-- Бургер (виден только на телефоне) -->
+  <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="menu">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+  <!-- Бургер (виден только на телефоне) -->
+  <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="menu">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<nav class="menu" id="menu" aria-label="Главное меню">
+  <ul class="menu__list">
+    <li><a class="menu__link" href="#about"   style="--i:0"><small>01</small>Обо мне</a></li>
+    <li><a class="menu__link" href="#work"    style="--i:1"><small>02</small>Что я делаю</a></li>
+    <li><a class="menu__link" href="#skills"  style="--i:2"><small>03</small>Навыки</a></li>
+    <li><a class="menu__link" href="#chaos"   style="--i:3"><small>04</small>Хаос → Порядок</a></li>
+    <li><a class="menu__link" href="#cases"   style="--i:4"><small>05</small>Кейсы</a></li>
+    <li><a class="menu__link" href="#path"    style="--i:5"><small>06</small>Мой путь</a></li>
+    <li><a class="menu__link" href="#garland" style="--i:6"><small>07</small>Мои будни</a></li>
+    <li><a class="menu__link" href="#faq"     style="--i:7"><small>08</small>Как работаем</a></li>
+    <li><a class="menu__link" href="#contact" style="--i:8"><small>09</small>Контакты</a></li>
+  </ul>
+
+  <aside class="menu__side">
+    <span class="menu__status"><i></i> Открыта для проектов</span>
+    <h3>Есть задача?<br>Давайте разберём.</h3>
+    <p>Отвечаю в течение дня.</p>
+    <a href="https://t.me/nastasiaa_dr" target="_blank" class="btn btn--primary">Написать в Telegram</a>
+    <a class="menu__mail" href="mailto:nastya.drigina.07@gmail.com">nastya.drigina.07@gmail.com</a>
+  </aside>
+</nav>
+  <!-- СЕКЦИЯ 1: HERO -->
+  <section class="hero">
+    <div class="hero__container">
+
+      <!-- ЛЕВАЯ ЧАСТЬ -->
+      <div class="hero__content">
+        <div class="hero__badge">
+          <span>✦</span> Открыта для новых проектов
+        </div>
+
+        <h1 class="hero__title">
+          ПРИВЕТ! Я <br>
+          <span class="text-pink">Анастасия</span>  <br>
+          <span class="text-lime">Business</span> Analyst
+        </h1>
+
+        <p class="hero__description">
+          Помогаю бизнесу и командам говорить на одном языке: собираю требования,
+          нахожу узкие места в процессах и превращаю размытые идеи
+          в понятные задачи для разработки.
+        </p>
+
+        <div class="hero__actions">
+          <a href="#feedback" class="btn btn--primary">
+  Связаться со мной
+</a>
+          <a href="#cases" class="btn btn--ghost">
+            Смотреть кейсы
+          </a>
+        </div>
+      </div>
+
+      <!-- ПРАВАЯ ЧАСТЬ -->
+      <div class="hero__image-wrapper">
+        <div class="blob blob--pink"></div>
+        <div class="blob blob--lime"></div>
+
+        <img
+          src="photo1.png"
+          alt="Фото Анастасии"
+          class="hero__image"
+        />
+
+        <div class="floating-badge">
+          <span>3+</span><br>года опыта
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Индикатор скролла -->
+    <a href="#work" class="hero__scroll" aria-label="Пролистать вниз">
+      <span class="hero__scroll-text">Листай вниз</span>
+      <span class="hero__scroll-arrow">↓</span>
+    </a>
+  </section>
+
+  <!-- СЕКЦИЯ 2: БЕГУЩАЯ СТРОКА -->
+  <section class="ticker" aria-hidden="true">
+    <div class="ticker__track">
+      <div class="ticker__group">
+        <span>Business Analysis</span><i>✦</i>
+        <span>Requirements</span><i>✦</i>
+        <span>User Stories</span><i>✦</i>
+        <span>Teamer</span><i>✦</i>
+        <span>Дошка</span><i>✦</i>
+        <span>Спектр</span><i>✦</i>
+        <span>SQL</span><i>✦</i>
+        <span>Stakeholders</span><i>✦</i>
+      </div>
+      <div class="ticker__group">
+          <span>Бизнес-анализ</span><i>✦</i>
+        <span>Сбор требований</span><i>✦</i>
+        <span>Пользовательские истории</span><i>✦</i>
+        <span>Схемы процессов</span><i>✦</i>
+        <span>Документирование</span><i>✦</i>
+        <span>Аналитика данных</span><i>✦</i>
+        <span>Постановка задач</span><i>✦</i>
+        <span>Коммуникация</span><i>✦</i>
+      </div>
+    </div>
+  </section> 
+  
+   <!-- СЕКЦИЯ: ОБО МНЕ -->
+  <section class="about" id="about">
+    <div class="about__container">
+
+      <!-- Левая колонка: Текст о себе -->
+      <div class="about__info">
+        <span class="about__label">Обо мне</span>
+
+        <h2 class="about__title">
+          Привет, я <span class="text-lime">Анастасия</span>
+        </h2>
+
+        <p class="about__text">
+          Я бизнес-аналитик, который верит: половина проблем в проектах — это не технологии, а недопонимание. Моя суперсила — задавать правильные вопросы и превращать хаос в понятные задачи.
+        </p>
+        <p class="about__text">
+          Люблю, когда документация читается как хорошая история, а схема процесса помещается на один экран. Говорю на одном языке с бизнесом, разработкой и дизайном.
+        </p>
+
+        <!-- Мини-статы -->
+        <div class="about__stats">
+          <div class="about__stat">
+            <span class="about__stat-num">3+</span>
+            <span class="about__stat-label">года опыта</span>
+          </div>
+          <div class="about__stat">
+            <span class="about__stat-num">15+</span>
+            <span class="about__stat-label">проектов</span>
+          </div>
+          <div class="about__stat">
+            <span class="about__stat-num">∞</span>
+            <span class="about__stat-label">вопросов «почему?»</span>
+          </div>
+        </div>
+
+        <a href="#cases" class="about__link">
+          Смотреть мои кейсы <span aria-hidden="true">→</span>
+        </a>
+      </div>
+
+      <!-- Правая колонка: Галерея фото (Слайдер) -->
+      <div class="about__gallery">
+        <!-- Кнопки навигации (видны только на ПК) -->
+        <button class="about__nav about__nav--prev" aria-label="Предыдущее фото">←</button>
+        <button class="about__nav about__nav--next" aria-label="Следующее фото">→</button>
+
+        <!-- Контейнер слайдера -->
+        <div class="about__slider" id="aboutSlider">
+          <!-- Замените src на свои фотографии -->
+          <div class="about__slide">
+            <img src="photo-about-1.jpg" alt="Анастасия" />
+          </div>
+          <div class="about__slide">
+            <img src="photo-about-2.jpg" alt="Рабочий процесс" />
+          </div>
+          <div class="about__slide">
+            <img src="photo-about-3.jpg" alt="Выступление" />
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+  <div class="torn torn--dark"></div>
+
+  <!-- СЕКЦИЯ 3: ЧТО Я ДЕЛАЮ (bento-grid) -->
+  <section class="work" id="work">
+    <div class="work__container">
+
+      <header class="work__header">
+        <h2 class="work__title">
+          Что я <span class="text-pink">делаю</span>
+        </h2>
+      </header>
+
+      <div class="bento">
+
+        <article class="card card--big">
+          <span class="card__num">01</span>
+
+           <img src="requirements.png" alt="Сбор требований" class="card__img" />
+          <h3 class="card__title">Сбор требований</h3>
+          <p class="card__text">
+            Провожу интервью со стейкхолдерами, разбираю хаос и превращаю его
+            в понятную структуру, с которой можно работать.
+          </p>
+        </article>
+
+        <article class="card card--tall card--dark card--with-bg">
+  <!-- Затемняющий слой -->
+  <div class="card__bg-overlay"></div>
+  
+  <!-- Контент карточки -->
+  <span class="card__num">02</span>
+  <h3 class="card__title">Анализ процессов</h3>
+  <p class="card__text">
+    Нахожу узкие места, предлагаю решения и показываю,
+    где команда теряет время и деньги.
+  </p>
+  <div class="card__arrow" aria-hidden="true">→</div>
+</article>
+
+        <article class="card card--user-stories">
+  <span class="card__num">03</span>
+  <img src="user-stories.png" alt="User Stories" class="card__img card__img--small" />
+  <h3 class="card__title">User Stories</h3>
+  <p class="card__text">
+    Описываю задачи так, чтобы команда понимала с полуслова.
+  </p>
+</article>
+
+        <article class="card card--docs">
+  <span class="card__num">04</span>
+  
+  <img src="documentation.png" alt="Документация" class="card__img card__img--small" />
+
+  <h3 class="card__title">Документация</h3>
+  <p class="card__text">
+    Confluence, ТЗ и майндмапы – всё в одном месте.
+  </p>
+</article>
+
+        <article class="card card--wide card--lime card--team">
+  <!-- Добавляем фото команды -->
+  <img src="team.png" alt="Мост между бизнесом и командой" class="card__team-img" />
+  
+  <span class="card__num">05</span>
+  <h3 class="card__title">Мост между бизнесом и командой</h3>
+  <p class="card__text">
+    Говорю на одном языке с бизнесом, разработкой и дизайном.
+  </p>
+</article>
+
+        <article class="card card--pink">
+          <span class="card__num">06</span>
+          <h3 class="card__title">Инструменты</h3>
+          <p class="card__text">
+             Teamer · Дошка · Спектр · SQL
+          </p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+<div class="torn torn--white" data-tape="Синхронизация смыслов" data-tape2="Бизнес ↔ IT"></div>
+  <section class="translator" id="translator">
+    <div class="translator__container">
+      
+      <div class="translator__header">
+        <span class="translator__label">Мой суперскилл</span>
+        <h2 class="translator__title">Синхронизация смыслов</h2>
+        <p class="translator__desc">Перевожу с языка бизнеса на язык IT и обратно. Нажмите на роль, чтобы увидеть, как звучит одна и та же задача.</p>
+      </div>
+
+      <div class="translator__tabs">
+        <button class="tr-tab active" data-target="business">🗣️ Бизнес</button>
+        <button class="tr-tab" data-target="dev">👨‍💻 Разработка</button>
+        <button class="tr-tab" data-target="ba">📋 Спецификация (Я)</button>
+      </div>
+
+      <div class="translator__content">
+        <!-- Вкладка 1: Бизнес -->
+        <div class="tr-panel active" id="business">
+          <div class="tr-bubble tr-bubble--left">
+            «Хочу кнопку, которая будет делать всё круто, но чтобы завтра было готово. И чтобы само всё работало.»
+          </div>
+        </div>
+
+        <!-- Вкладка 2: Разработка -->
+        <div class="tr-panel" id="dev">
+          <div class="tr-bubble tr-bubble--right">
+            «Что за кнопка? Где она должна быть? Какой цвет? Что значит "круто"? У меня нет на это времени.»
+          </div>
+        </div>
+
+        <!-- Вкладка 3: Аналитик -->
+        <div class="tr-panel" id="ba">
+          <div class="tr-bubble tr-bubble--ba">
+            <div class="doc-header">
+              <span class="doc-badge">User Story</span>
+              <span class="doc-id">TASK-1024</span>
+            </div>
+            <p class="doc-text">Как пользователь, я хочу нажать кнопку «Сгенерировать отчет», чтобы получить данные в один клик.</p>
+            
+            <div class="doc-header">
+              <span class="doc-badge">Acceptance Criteria</span>
+            </div>
+            <ul class="doc-list">
+              <li>Кнопка розовая, по центру экрана.</li>
+              <li>Генерация занимает не более 2 секунд.</li>
+              <li>При успехе появляется уведомление.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section> <!-- конец TRANSLATOR -->
+<div class="torn torn--lime" data-variant="medium" data-star="✦"></div>
+
+<!-- СЕКЦИЯ: ХАОС → ПОРЯДОК -->
+<section class="chaos" id="chaos">
+  <div class="chaos__container">
+    <span class="chaos__label">Как я работаю</span>
+    <h2 class="chaos__title">Хаос <span class="text-pink">→</span> <span class="text-lime">Порядок</span></h2>
+    <p class="chaos__desc">
+      Так выглядит бриф от заказчика. Подвигайте стикеры, а потом посмотрите, что с ними делает аналитик.
+    </p>
+
+    <div class="chaos__bar">
+      <div class="chaos__meter">
+        <div class="chaos__meter-label"><span>Уровень хаоса</span><b id="chaosPct">100%</b></div>
+        <div class="chaos__meter-track"><div class="chaos__meter-fill"></div></div>
+      </div>
+      <button class="btn btn--primary" id="chaosBtn" type="button">Навести порядок ✦</button>
+    </div>
+
+    <div class="chaos__board" id="chaosBoard"></div>
+  </div>
+</section>
+
+<div class="torn torn--dark" data-variant="sharp"></div>
+    <section class="cases" id="cases">
+    <div class="cases__container">
+      
+      <div class="cases__header reveal">
+        <span class="cases__label">Портфолио</span>
+        <h2 class="cases__title">Кейсы, которыми <span class="text-pink">горжусь</span></h2>
+        <p class="cases__desc">Реальные задачи, которые принесли бизнесу пользу.</p>
+      </div>
+      <div class="cases__accordion">
+        
+        <!-- КЕЙС 1 -->
+        <details class="accordion-item reveal" name="case-accordion" open>
+          <summary class="accordion-header">
+            <div class="accordion-header__left">
+              <span class="accordion-num">01</span>
+              <h3 class="accordion-title">Разработка личного кабинета для B2B</h3>
+            </div>
+            <div class="accordion-header__right">
+              <span class="case-tag">Fintech</span>
+              <span class="accordion-icon">+</span>
+            </div>
+          </summary>
+          
+          <div class="accordion-content">
+            <div class="accordion-inner">
+              <div class="accordion-grid">
+                <div class="acc-step">
+                  <span class="acc-step__label">Задача</span>
+                  <p>Хаос в требованиях, заказчик и разработка не понимают друг друга. Сроки горят.</p>
+                </div>
+                <div class="acc-step">
+                  <span class="acc-step__label">Что сделала</span>
+                  <p>Провела 10+ интервью, составила BPMN-схемы, написала 45 User Stories с критериями приемки.</p>
+                </div>
+                <div class="acc-step acc-step--result">
+                  <span class="acc-step__label">Результат</span>
+                  <div class="acc-metric">40%</div>
+                  <p>сократилось время на согласование задач. Релиз точно в срок.</p>
+                </div>
+              </div>
+              <!-- Ссылка на полный кейс (если нужно) -->
+              <a href="case.html?id=1" class="acc-link">Читать полный кейс →</a>
+            </div>
+          </div>
+        </details>
+
+        <!-- КЕЙС 2 -->
+        <details class="accordion-item reveal" name="case-accordion">
+          <summary class="accordion-header">
+            <div class="accordion-header__left">
+              <span class="accordion-num">02</span>
+              <h3 class="accordion-title">Оптимизация процесса возврата товаров</h3>
+            </div>
+            <div class="accordion-header__right">
+              <span class="case-tag">E-commerce</span>
+              <span class="accordion-icon">+</span>
+            </div>
+          </summary>
+          
+          <div class="accordion-content">
+            <div class="accordion-inner">
+              <div class="accordion-grid">
+                <div class="acc-step">
+                  <span class="acc-step__label">Задача</span>
+                  <p>Клиенты жалуются на долгий возврат средств (10 дней), поддержка перегружена тикетами.</p>
+                </div>
+                <div class="acc-step">
+                  <span class="acc-step__label">Что сделала</span>
+                  <p>Проанализировала процесс «как есть», выявила 3 узких места, предложила автоматизацию статусов в CRM.</p>
+                </div>
+                <div class="acc-step acc-step--result">
+                  <span class="acc-step__label">Результат</span>
+                  <div class="acc-metric">-25%</div>
+                  <p>нагрузки на саппорт. Время возврата сократилось с 10 до 3 дней.</p>
+                </div>
+              </div>
+              <a href="case.html?id=2" class="acc-link">Читать полный кейс →</a>
+            </div>
+          </div>
+        </details>
+
+        <!-- КЕЙС 3 -->
+        <details class="accordion-item reveal" name="case-accordion">
+          <summary class="accordion-header">
+            <div class="accordion-header__left">
+              <span class="accordion-num">03</span>
+              <h3 class="accordion-title">MVP личного кабинета студента</h3>
+            </div>
+            <div class="accordion-header__right">
+              <span class="case-tag">EdTech</span>
+              <span class="accordion-icon">+</span>
+            </div>
+          </summary>
+          
+          <div class="accordion-content">
+            <div class="accordion-inner">
+              <div class="accordion-grid">
+                <div class="acc-step">
+                  <span class="acc-step__label">Задача</span>
+                  <p>Высокий отток пользователей на этапе регистрации. Интерфейс перегружен полями.</p>
+                </div>
+                <div class="acc-step">
+                  <span class="acc-step__label">Что сделала</span>
+                  <p>Собрала требования, составила CJM, сократила количество шагов при регистрации с 5 до 2.</p>
+                </div>
+                <div class="acc-step acc-step--result">
+                  <span class="acc-step__label">Результат</span>
+                  <div class="acc-metric">+18%</div>
+                  <p>конверсия в успешную регистрацию.</p>
+                </div>
+              </div>
+              <a href="case.html?id=3" class="acc-link">Читать полный кейс →</a>
+            </div>
+          </div>
+        </details>
+
+        <!-- КЕЙС 4 -->
+        <details class="accordion-item reveal" name="case-accordion">
+          <summary class="accordion-header">
+            <div class="accordion-header__left">
+              <span class="accordion-num">04</span>
+              <h3 class="accordion-title">Мост между бизнесом и командой</h3>
+            </div>
+            <div class="accordion-header__right">
+              <span class="case-tag">Коммуникация</span>
+              <span class="accordion-icon">+</span>
+            </div>
+          </summary>
+          
+          <div class="accordion-content">
+            <div class="accordion-inner">
+              <div class="accordion-grid">
+                <div class="acc-step">
+                  <span class="acc-step__label">Задача</span>
+                  <p>Постоянные конфликты и срыв дедлайнов из-за недопонимания между заказчиком и IT.</p>
+                </div>
+                <div class="acc-step">
+                  <span class="acc-step__label">Что сделала</span>
+                  <p>Настроила регулярные демо, ввела единый глоссарий, стала единой точкой входа для вопросов.</p>
+                </div>
+                <div class="acc-step acc-step--result">
+                  <span class="acc-step__label">Результат</span>
+                  <div class="acc-metric">0</div>
+                  <p>конфликтов на релизе. Команда заговорила на одном языке.</p>
+                </div>
+              </div>
+              <a href="case.html?id=4" class="acc-link">Читать полный кейс →</a>
+            </div>
+          </div>
+        </details>
+
+      </div>
+    </div>
+  </section>
+  
+<div class="torn torn--white" data-variant="sharp"></div>
+
+
+      <!-- СЕКЦИЯ: ГИРЛЯНДА С ФОТО -->
+  <section class="garland-section" id="garland">
+    <div class="garland-container">
+      
+      <div class="garland-header reveal">
+        <span class="garland-label">Мои будни</span>
+        <h2 class="garland-title">Жизнь <span class="text-lime">до и после</span> созвонов</h2>
+        <p class="garland-desc">Немного личного. То, что не попадает в строгие отчеты и Jira.</p>
+      </div>
+
+      <div class="garland">
+        
+        <!-- РЯД 1 -->
+        <div class="garland-row">
+          <div class="garland-wire"></div>
+          <div class="garland-lights">
+            <span class="light light--pink" style="left: 10%;"></span>
+            <span class="light light--lime" style="left: 30%; animation-delay: 0.5s;"></span>
+            <span class="light light--pink" style="left: 50%; animation-delay: 1.2s;"></span>
+            <span class="light light--lime" style="left: 70%; animation-delay: 0.3s;"></span>
+            <span class="light light--pink" style="left: 90%; animation-delay: 0.8s;"></span>
+          </div>
+
+          <div class="garland-photos">
+            <div class="garland-photo reveal" style="--rot: -3deg; --delay: 0.1s; --top: 10px;">
+              <div class="pin"></div>
+              <div class="polaroid">
+                <div class="polaroid__img-wrapper"><img src="photo-life-1.jpg" alt="Фото"></div>
+                <span class="polaroid__caption">Учеба</span>
+              </div>
+            </div>
+            <div class="garland-photo reveal" style="--rot: 2deg; --delay: 0.2s; --top: 30px;">
+              <div class="pin"></div>
+              <div class="polaroid">
+                <div class="polaroid__img-wrapper"><img src="photo-life-2.jpg" alt="Фото"></div>
+                <span class="polaroid__caption">Друзья</span>
+              </div>
+            </div>
+            <div class="garland-photo reveal" style="--rot: -4deg; --delay: 0.3s; --top: 30px;">
+              <div class="pin"></div>
+              <div class="polaroid">
+                <div class="polaroid__img-wrapper"><img src="photo-life-3.jpg" alt="Фото"></div>
+                <span class="polaroid__caption">Кофе</span>
+              </div>
+            </div>
+            <div class="garland-photo reveal" style="--rot: 3deg; --delay: 0.4s; --top: 10px;">
+              <div class="pin"></div>
+              <div class="polaroid">
+                <div class="polaroid__img-wrapper"><img src="photo-life-4.jpg" alt="Фото"></div>
+                <span class="polaroid__caption">Спорт</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- РЯД 2 -->
+        <div class="garland-row">
+          <div class="garland-wire"></div>
+          <div class="garland-lights">
+            <span class="light light--lime" style="left: 10%; animation-delay: 0.9s;"></span>
+            <span class="light light--pink" style="left: 30%; animation-delay: 0.2s;"></span>
+            <span class="light light--lime" style="left: 50%; animation-delay: 1.5s;"></span>
+            <span class="light light--pink" style="left: 70%; animation-delay: 0.6s;"></span>
+            <span class="light light--lime" style="left: 90%; animation-delay: 1.1s;"></span>
+          </div>
+
+          <div class="garland-photos">
+            <div class="garland-photo reveal" style="--rot: 4deg; --delay: 0.5s; --top: 10px;">
+              <div class="pin"></div>
+              <div class="polaroid">
+                <div class="polaroid__img-wrapper"><img src="photo-life-5.jpg" alt="Фото"></div>
+                <span class="polaroid__caption">Отдых</span>
+              </div>
+            </div>
+            <div class="garland-photo reveal" style="--rot: -3deg; --delay: 0.6s; --top: 30px;">
+              <div class="pin"></div>
+              <div class="polaroid">
+                <div class="polaroid__img-wrapper"><img src="photo-life-6.jpg" alt="Фото"></div>
+                <span class="polaroid__caption">Семья</span>
+              </div>
+            </div>
+            <div class="garland-photo reveal" style="--rot: 2deg; --delay: 0.7s; --top: 30px;">
+              <div class="pin"></div>
+              <div class="polaroid">
+                <div class="polaroid__img-wrapper"><img src="photo-life-7.jpg" alt="Фото"></div>
+                <span class="polaroid__caption">Прогулки</span>
+              </div>
+            </div>
+            <div class="garland-photo reveal" style="--rot: -5deg; --delay: 0.8s; --top: 10px;">
+              <div class="pin"></div>
+              <div class="polaroid">
+                <div class="polaroid__img-wrapper"><img src="photo-life-8.jpg" alt="Фото"></div>
+                <span class="polaroid__caption">Приключения</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+    <div class="torn torn--dark" data-variant="medium" data-star="✦"></div>
+    <!-- СЕКЦИЯ 5: КОНТАКТЫ -->
+  <section class="contact" id="contact">
+    <div class="contact__container">
+      
+               <div class="contact__header">
+        <span class="contact__label">Связаться со мной</span>
+        <h2 class="contact__title">
+          Есть идея?<br>
+          Давайте <span class="highlight">обсудим</span>.
+        </h2>
+        <p class="contact__desc">
+          Всегда открыта к интересным проектам, консультациям<br>
+          и новым знакомствам. Выберите удобный способ связи.
+        </p>
+      </div>
+
+      <!-- Карточки-ссылки -->
+      <div class="contact__grid">
+        <a href="https://t.me/nastasiaa_dr" target="_blank" class="contact__card">
+          <span class="contact__card-icon">✈️</span>
+          <div class="contact__card-info">
+            <span class="contact__card-title">Telegram</span>
+            <span class="contact__card-subtitle">@nastasiaa_dr</span>
+          </div>
+          <span class="contact__card-arrow">↗</span>
+        </a>
+
+        <a href="mailto:nastya.drigina.07@gmail.com" class="contact__card">
+          <span class="contact__card-icon">✉️</span>
+          <div class="contact__card-info">
+            <span class="contact__card-title">Email</span>
+            <span class="contact__card-subtitle">nastya.drigina.07@gmail.com</span>
+          </div>
+          <span class="contact__card-arrow">↗</span>
+        </a>
+
+        <a href="#" target="_blank" class="contact__card">
+          <span class="contact__card-icon">📄</span>
+          <div class="contact__card-info">
+            <span class="contact__card-title">Резюме</span>
+            <span class="contact__card-subtitle">Скачать PDF</span>
+          </div>
+          <span class="contact__card-arrow">↗</span>
+        </a>
+      </div>
+
+    </div>
+  </section>
+<div class="torn torn--pink" data-variant="medium"></div>
+<!-- СЕКЦИЯ: ОБРАТНАЯ СВЯЗЬ -->
+<section class="feedback" id="feedback">
+  <div class="feedback__container">
+    <div class="feedback__header">
+      <span class="feedback__label">Обратная связь</span>
+      <h2 class="feedback__title">Оставьте отзыв</h2>
+      <p class="feedback__desc">
+        Расскажите, как вам сайт или работа со мной. Это поможет стать лучше.
+      </p>
+    </div>
+
+    <form
+      class="feedback__form"
+      id="feedback-form"
+      action="https://api.web3forms.com/submit"
+      method="POST"
+    >
+      <!-- Твой ключ Web3Forms -->
+      <input type="hidden" name="access_key" value="480c6031-999d-4f65-9099-bd7264b3669a">
+      <input type="hidden" name="subject" value="Новый отзыв с сайта-портфолио">
+      <input type="hidden" name="from_name" value="Сайт Анастасии">
+      <!-- Защита от спама (honeypot) -->
+      <input type="checkbox" name="botcheck" style="display:none">
+
+      <div class="feedback__row">
+        <label class="feedback__field">
+          <span>Имя</span>
+          <input type="text" name="name" required maxlength="80" placeholder="Как вас зовут?">
+        </label>
+      </div>
+
+      <label class="feedback__field">
+        <span>Отзыв</span>
+        <textarea name="message" rows="5" required maxlength="2000"
+                  placeholder="Что думаете о сайте?"></textarea>
+      </label>
+
+      <button type="submit" class="btn btn--primary feedback__submit">
+        Отправить отзыв
+      </button>
+
+      <p class="feedback__status" id="feedback-status"></p>
+    </form>
+  </div>
+</section>
+<div data-star="✦" class="torn torn--dark" data-variant="medium" data-star="✦"></div>
+
+  <!-- СЕКЦИЯ 6: ТЕМНЫЙ ФУТЕР (по референсу) -->
+  <footer class="footer">
+    <div class="footer__container">
+      
+      <!-- Верхняя часть футера (колонки) -->
+      <div class="footer__top">
+        
+        <!-- Колонка 1: Лого/Инфо -->
+        <div class="footer__col footer__col--brand">
+          <div class="footer__logo">
+            <span class="footer__logo-icon">✦</span>
+            <span class="footer__logo-text">Анастасия</span>
+          </div>
+          <p class="footer__brand-desc">Business Analyst</p>
+          
+          <div class="footer__contact-info">
+            <a href="tel:+375(29)6586873" class="footer__phone">+375(29)658-68-73</a>
+            <p class="footer__work-hours">Отвечаю в течение дня</p>
+          </div>
+
+          <div class="footer__socials">
+            <a href="https://t.me/your_nickname" class="footer__social-btn">Telegram</a>
+            <a href="https://wa.me/70000000000" class="footer__social-btn">WhatsApp</a>
+          </div>
+        </div>
+
+        <!-- Колонка 2: Обо мне -->
+        <div class="footer__col">
+          <h4 class="footer__col-title">Навигация</h4>
+          <ul class="footer__links">
+            <li><a href="#about">Обо мне</a></li>
+            <li><a href="#work">Мои кейсы</a></li>
+            <li><a href="#">Резюме (PDF)</a></li>
+          </ul>
+        </div>
+
+        <!-- Колонка 3: Услуги -->
+        <div class="footer__col">
+          <h4 class="footer__col-title">Чем помогаю</h4>
+          <ul class="footer__links">
+            <li><a href="#">Сбор требований</a></li>
+            <li><a href="#">Анализ процессов</a></li>
+            <li><a href="#">User Stories</a></li>
+            <li><a href="#">Документирование</a></li>
+          </ul>
+        </div>
+
+        <!-- Колонка 4: Контакты -->
+        <div class="footer__col">
+          <h4 class="footer__col-title">Контакты</h4>
+          <ul class="footer__links">
+            <li><a href="mailto:nastya.drigina.07@gmail.com">nastya.drigina.07@gmail.com</a></li>
+            <li><a href="https://t.me/your_nickname" target="_blank">Telegram</a></li>
+            <li><a href="#" target="_blank">LinkedIn</a></li>
+            <li><a href="#" target="_blank">GitHub / Хабр</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Нижняя часть футера (Копирайт и соцсети) -->
+      <div class="footer__bottom">
+        <p class="footer__copyright">© 2026 Анастасия. Все права защищены.</p>
+        <p class="footer__madeby">Сделано с любовью к структуре.</p>
+      </div>
+
+    </div>
+  </footer>
+  
+
+
+  <!-- ВСТАВИТЬ СЮДА: Скрипт для слайдера -->
+     <!-- ЛАЙТБОКС -->
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox__overlay"></div>
+    <div class="lightbox__content">
+      <button class="lightbox__close" aria-label="Закрыть">✕</button>
+      <div class="lightbox__img-wrapper">
+        <img src="" alt="Просмотр" id="lightbox-img">
+      </div>
+      <p class="lightbox__caption" id="lightbox-caption"></p>
+    </div>
+    <!-- Контейнер для искр -->
+    <div class="lightbox__sparks" id="sparks-container"></div>
+  </div>
+    <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // --- СЛАЙДЕР В ОБО МНЕ ---
+      const slider = document.getElementById('aboutSlider');
+      const btnPrev = document.querySelector('.about__nav--prev');
+      const btnNext = document.querySelector('.about__nav--next');
+
+      if (slider && btnPrev && btnNext) {
+        const getScrollAmount = () => {
+          const slide = slider.querySelector('.about__slide');
+          return slide ? slide.offsetWidth : 300;
+        };
+        btnPrev.addEventListener('click', () => {
+          slider.scrollBy({ left: -getScrollAmount(), behavior: 'smooth' });
+        });
+        btnNext.addEventListener('click', () => {
+          slider.scrollBy({ left: getScrollAmount(), behavior: 'smooth' });
+        });
+      }
+
+      // --- АНИМАЦИЯ ПОЯВЛЕНИЯ ---
+      const revealElements = document.querySelectorAll('.reveal');
+      const revealObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('active');
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.15 });
+      revealElements.forEach(el => revealObserver.observe(el));
+
+      // --- ЭФФЕКТ СВЕЧЕНИЯ КАРТОЧЕК КЕЙСОВ ---
+      const tiltCards = document.querySelectorAll('[data-tilt]');
+      tiltCards.forEach(card => {
+        const glow = card.querySelector('.case-card__glow');
+        if (!glow) return;
+        card.addEventListener('mousemove', (e) => {
+          const rect = card.getBoundingClientRect();
+          glow.style.left = `${e.clientX - rect.left}px`;
+          glow.style.top = `${e.clientY - rect.top}px`;
+        });
+      });
+
+      // --- ПЕРЕКЛЮЧАТЕЛЬ ВКЛАДОК (ПЕРЕВОДЧИК) ---
+      const trTabs = document.querySelectorAll('.tr-tab');
+      const trPanels = document.querySelectorAll('.tr-panel');
+      trTabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          trTabs.forEach(t => t.classList.remove('active'));
+          trPanels.forEach(p => p.classList.remove('active'));
+          tab.classList.add('active');
+          const targetId = tab.getAttribute('data-target');
+          document.getElementById(targetId).classList.add('active');
+        });
+      });
+// --- РВАНАЯ БУМАГА (спокойная версия) ---
+const rnd = (a, b) => a + Math.random() * (b - a);
+
+// характер края: высота зубцов, угол среза, шанс глубоких надрывов
+const TORN_VARIANTS = {
+  sharp:  { spike: 24, slope: [14, 22], deep: 0.12 },
+  medium: { spike: 16, slope: [8, 14],  deep: 0.06 },
+  soft:   { spike: 10, slope: [3, 8],   deep: 0.02 }
+};
+
+const makeEdge = (baseY, v, slope) => {
+  const pts = [];
+  let x = 0, i = 0;
+  while (x < 100) {
+    const base = baseY + slope * (x / 100);
+    const dir = i % 2 ? -1 : 1;
+    let amp = rnd(3, v.spike);
+    if (Math.random() < v.deep) amp += rnd(10, 18);
+    pts.push([x, Math.max(6, Math.min(94, base + dir * amp))]);
+    x += rnd(0.8, 2.8);
+    i++;
+  }
+  pts.push([100, baseY + slope]);
+  return pts;
+};
+
+const toPoly = pts =>
+  'polygon(0% 0%, 100% 0%, ' +
+  pts.slice().reverse().map(p => `${p[0].toFixed(2)}% ${p[1].toFixed(1)}%`).join(', ') +
+  ')';
+
+const tornEls = document.querySelectorAll('.torn');
+
+tornEls.forEach(el => {
+  const v = TORN_VARIANTS[el.dataset.variant] || TORN_VARIANTS.medium;
+  const slope = rnd(v.slope[0], v.slope[1]) * (Math.random() > 0.5 ? 1 : -1);
+
+  [
+    ['neon', makeEdge(46, v, slope)],
+    ['rim',  makeEdge(36, v, slope)],
+    ['main', makeEdge(26, v, slope)]
+  ].forEach(([name, pts]) => {
+    const d = document.createElement('div');
+    d.className = `torn__layer torn__layer--${name}`;
+    d.style.clipPath = toPoly(pts);
+    d.style.webkitClipPath = toPoly(pts);
+    el.appendChild(d);
+  });
+
+  // маленькая звёздочка, если указан data-star
+  if (el.dataset.star) {
+    const s = document.createElement('span');
+    s.className = 'torn__star' + (Math.random() > 0.5 ? ' torn__star--pink' : '');
+    s.textContent = el.dataset.star;
+    s.style.left = `${rnd(10, 88)}%`;
+    s.style.top = `${rnd(5, 45)}%`;
+    s.style.fontSize = `${rnd(30, 44)}px`;
+    s.style.setProperty('--r', `${rnd(-20, 20)}deg`);
+    el.appendChild(s);
+  }
+});
+
+const tornObserver = new IntersectionObserver(entries => {
+  entries.forEach(e => e.target.classList.toggle('is-in', e.isIntersecting));
+}, { threshold: 0.2 });
+tornEls.forEach(el => tornObserver.observe(el));
+
+const updateTorn = () => {
+  const vh = window.innerHeight;
+  tornEls.forEach(el => {
+    const r = el.getBoundingClientRect();
+    const p = (r.top + r.height / 2 - vh / 2) / vh;
+    el.style.setProperty('--p', Math.max(-1, Math.min(1, p)).toFixed(3));
+  });
+};
+window.addEventListener('scroll', updateTorn, { passive: true });
+updateTorn();
+// --- ХАОС → ПОРЯДОК ---
+const chaos = document.getElementById('chaos');
+const board = document.getElementById('chaosBoard');
+const chaosBtn = document.getElementById('chaosBtn');
+const chaosPct = document.getElementById('chaosPct');
+
+if (chaos && board && chaosBtn) {
+  const GROUPS = ['MUST', 'SHOULD', 'LATER'];
+  const COLORS = ['lime', 'pink', 'paper'];
+  const NOTES = [
+    { c: 'Срочно!!!',                  o: 'Релиз MVP: 15 марта',                    g: 0 },
+    { c: 'Ну там всё понятно',         o: 'User Story + критерии приёмки',          g: 0 },
+    { c: 'Чтобы само всё работало',    o: 'Автообновление статусов, ответ до 2 сек', g: 0 },
+    { c: 'Хочу как у конкурентов',     o: 'Анализ 3 конкурентов, список фич',       g: 1 },
+    { c: 'Чтобы красиво',              o: 'UI-кит согласован с дизайном',           g: 1 },
+    { c: 'Сделайте как в прошлый раз', o: 'Уточнить: что именно, дать ссылку',      g: 1 },
+    { c: 'Можно ещё чатик?',           o: 'Чат — в бэклог, версия 2',               g: 2 },
+    { c: 'А вдруг пригодится',         o: 'Вне MVP, пересмотр через квартал',       g: 2 }
+  ];
+
+  let ordered = false;
+  let zTop = 10;
+  const rnd = (a, b) => a + Math.random() * (b - a);
+
+  // заголовки колонок
+  const colTitles = GROUPS.map(t => {
+    const s = document.createElement('span');
+    s.className = 'chaos__col-title';
+    s.textContent = t;
+    board.appendChild(s);
+    return s;
+  });
+
+  // стикеры
+  const notes = NOTES.map((n, i) => {
+    const el = document.createElement('div');
+    el.className = `chaos-note chaos-note--${COLORS[i % 3]}`;
+    el.innerHTML =
+      `<span class="chaos-note__t chaos-note__t--chaos">${n.c}</span>` +
+      `<span class="chaos-note__t chaos-note__t--order">${n.o}</span>` +
+      `<span class="chaos-note__tag">${GROUPS[n.g]}</span>`;
+    el.style.setProperty('--d', `${i * 0.06}s`);
+    board.appendChild(el);
+    return { el, data: n, fx: rnd(0, 1), fy: rnd(0, 1), rot: rnd(-12, 12) };
+  });
+
+  const layout = () => {
+    const W = board.clientWidth;
+    const narrow = W < 640;
+    const noteW = narrow ? W - 32 : Math.min(220, W / 3 - 30);
+    const noteH = narrow ? 64 : 104;
+    const chaosH = narrow ? 560 : 500;
+    const rows = [0, 0, 0];
+    let H = chaosH;
+
+    if (ordered) {
+      H = narrow
+        ? 24 + NOTES.length * (noteH + 14)
+        : 64 + 3 * (noteH + 16) + 12;
+    }
+    board.style.height = `${H}px`;
+
+    const sorted = narrow
+      ? [...notes].sort((a, b) => a.data.g - b.data.g)
+      : notes;
+
+    sorted.forEach((n, idx) => {
+      n.el.style.width = `${noteW}px`;
+      n.el.style.height = `${noteH}px`;
+      let x, y, rot;
+      if (ordered) {
+        if (narrow) {
+          x = 16; y = 20 + idx * (noteH + 14);
+        } else {
+          const g = n.data.g;
+          const colW = W / 3;
+          x = colW * g + (colW - noteW) / 2;
+          y = 64 + rows[g] * (noteH + 16);
+          rows[g]++;
+        }
+        rot = 0;
+      } else {
+        x = n.fx * (W - noteW);
+        y = n.fy * (H - noteH);
+        rot = n.rot;
+      }
+      n.el.style.left = `${x}px`;
+      n.el.style.top = `${y}px`;
+      n.el.style.transform = `rotate(${rot}deg)`;
+    });
+
+    colTitles.forEach((t, g) => {
+      t.style.left = `${(W / 3) * g + (W / 3) / 2}px`;
+      t.style.transform = '';
+      t.style.marginLeft = '-24px';
+    });
+  };
+
+  // перетаскивание (только в режиме хаоса)
+  notes.forEach(n => {
+    let sx, sy, ox, oy;
+    n.el.addEventListener('pointerdown', e => {
+      if (ordered) return;
+      n.el.setPointerCapture(e.pointerId);
+      n.el.classList.add('is-drag');
+      n.el.style.zIndex = ++zTop;
+      sx = e.clientX; sy = e.clientY;
+      ox = n.el.offsetLeft; oy = n.el.offsetTop;
+      n.el.style.transform = `rotate(${n.rot}deg) scale(1.06)`;
+    });
+    n.el.addEventListener('pointermove', e => {
+      if (!n.el.classList.contains('is-drag')) return;
+      const W = board.clientWidth, H = board.clientHeight;
+      const x = Math.max(0, Math.min(W - n.el.offsetWidth, ox + e.clientX - sx));
+      const y = Math.max(0, Math.min(H - n.el.offsetHeight, oy + e.clientY - sy));
+      n.el.style.left = `${x}px`;
+      n.el.style.top = `${y}px`;
+      n.fx = x / Math.max(1, W - n.el.offsetWidth);
+      n.fy = y / Math.max(1, H - n.el.offsetHeight);
+    });
+    const drop = () => {
+      if (!n.el.classList.contains('is-drag')) return;
+      n.el.classList.remove('is-drag');
+      n.el.style.transform = `rotate(${n.rot}deg)`;
+    };
+    n.el.addEventListener('pointerup', drop);
+    n.el.addEventListener('pointercancel', drop);
+  });
+
+  // искры
+  const burst = () => {
+    for (let i = 0; i < 40; i++) {
+      const s = document.createElement('div');
+      s.className = 'spark spark--star';
+      s.textContent = '✦';
+      const color = Math.random() > 0.5 ? 'var(--pink)' : 'var(--lime)';
+      const a = Math.random() * Math.PI * 2;
+      const d = 120 + Math.random() * 280;
+      s.style.color = color;
+      s.style.left = '50%';
+      s.style.top = '50%';
+      s.style.zIndex = 100;
+      s.style.setProperty('--x', `${Math.cos(a) * d}px`);
+      s.style.setProperty('--y', `${Math.sin(a) * d * 0.6}px`);
+      s.style.fontSize = `${10 + Math.random() * 14}px`;
+      board.appendChild(s);
+      setTimeout(() => s.remove(), 1600);
+    }
+  };
+
+  // счётчик хаоса
+  const animatePct = (from, to) => {
+    const t0 = performance.now();
+    const step = t => {
+      const k = Math.min(1, (t - t0) / 1000);
+      chaosPct.textContent = `${Math.round(from + (to - from) * k)}%`;
+      if (k < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  };
+
+  chaosBtn.addEventListener('click', () => {
+    ordered = !ordered;
+    chaos.classList.toggle('is-order', ordered);
+    if (!ordered) notes.forEach(n => { n.rot = rnd(-12, 12); });
+    chaosBtn.textContent = ordered ? 'Вернуть хаос ↺' : 'Навести порядок ✦';
+    animatePct(ordered ? 100 : 0, ordered ? 0 : 100);
+    layout();
+    if (ordered) burst();
+  });
+
+  window.addEventListener('resize', layout);
+  layout();
+}// --- БУРГЕР-МЕНЮ ---
+const burger = document.getElementById('burger');
+const menu = document.getElementById('menu');
+
+if (burger && menu) {
+  const links = menu.querySelectorAll('.menu__link');
+
+  const setMenu = open => {
+    menu.classList.toggle('is-open', open);
+    burger.classList.toggle('is-open', open);
+    burger.setAttribute('aria-expanded', open);
+    burger.setAttribute('aria-label', open ? 'Закрыть меню' : 'Открыть меню');
+    document.body.classList.toggle('menu-lock', open);
+  };
+
+  burger.addEventListener('click', () => setMenu(!menu.classList.contains('is-open')));
+  links.forEach(l => l.addEventListener('click', () => setMenu(false)));
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') setMenu(false);
+  });
+
+  // подсветка текущего раздела
+  const map = {};
+  links.forEach(l => { map[l.getAttribute('href').slice(1)] = l; });
+  const spy = new IntersectionObserver(entries => {
+    entries.forEach(en => {
+      if (en.isIntersecting) {
+        links.forEach(l => l.classList.remove('is-current'));
+        map[en.target.id]?.classList.add('is-current');
+      }
+    });
+  }, { rootMargin: '-45% 0px -50% 0px' });
+  Object.keys(map).forEach(id => {
+    const sec = document.getElementById(id);
+    if (sec) spy.observe(sec);
+  });
+}
+      // --- ЛАЙТБОКС С ИСКРАМИ ---
+      const lightbox = document.getElementById('lightbox');
+      const lightboxImg = document.getElementById('lightbox-img');
+      const lightboxCaption = document.getElementById('lightbox-caption');
+      const closeBtn = document.querySelector('.lightbox__close');
+      const overlay = document.querySelector('.lightbox__overlay');
+      const sparksContainer = document.getElementById('sparks-container');
+      const garlandPhotos = document.querySelectorAll('.garland-photo');
+
+      if (!lightbox) return;
+
+      const createSparks = (x, y) => {
+        for (let i = 0; i < 60; i++) {
+          const spark = document.createElement('div');
+          
+          if (Math.random() > 0.5) {
+            spark.classList.add('spark', 'spark--star');
+            spark.textContent = '✦';
+          } else {
+            spark.classList.add('spark');
+          }
+          
+          const isPink = Math.random() > 0.5;
+          const color = isPink ? 'var(--pink)' : 'var(--lime)';
+          spark.style.color = color;
+          spark.style.backgroundColor = isPink ? color : 'transparent';
+          spark.style.boxShadow = `0 0 15px ${color}, 0 0 30px ${color}`;
+
+          const angle = Math.random() * Math.PI * 2;
+          const distance = 150 + Math.random() * 300; 
+          
+          spark.style.left = `${x}px`;
+          spark.style.top = `${y}px`;
+          spark.style.setProperty('--x', `${Math.cos(angle) * distance}px`);
+          spark.style.setProperty('--y', `${Math.sin(angle) * distance}px`);
+          
+          const size = 6 + Math.random() * 12;
+          spark.style.width = `${size}px`;
+          spark.style.height = `${size}px`;
+          spark.style.animationDelay = `${Math.random() * 0.3}s`;
+          
+          sparksContainer.appendChild(spark);
+          setTimeout(() => spark.remove(), 1500);
+        }
+      };
+
+      garlandPhotos.forEach(photo => {
+        photo.addEventListener('click', (e) => {
+          const img = photo.querySelector('img');
+          const caption = photo.querySelector('.polaroid__caption').textContent;
+          if (!img) return;
+          
+          lightboxImg.src = img.src;
+          lightboxCaption.textContent = caption;
+          lightbox.classList.add('active');
+          document.body.style.overflow = 'hidden';
+
+          const rect = photo.getBoundingClientRect();
+          createSparks(rect.left + rect.width / 2, rect.top + rect.height / 2);
+        });
+      });
+
+      const closeLightbox = () => {
+        lightbox.classList.remove('active');
+        document.body.style.overflow = '';
+        setTimeout(() => {
+          lightboxImg.src = '';
+          lightboxCaption.textContent = '';
+        }, 400);
+      };
+
+      closeBtn.addEventListener('click', closeLightbox);
+      overlay.addEventListener('click', closeLightbox);
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && lightbox.classList.contains('active')) {
+          closeLightbox();
+        }
+      });
+    });
+
+  /* ================= ФОРМА ОБРАТНОЙ СВЯЗИ ================= */
+document.addEventListener('DOMContentLoaded', function () {
+  const form = document.getElementById('feedback-form');
+  const status = document.getElementById('feedback-status');
+  if (!form || !status) return;
+
+  form.addEventListener('submit', async function (e) {
+    e.preventDefault();
+    status.textContent = 'Отправляем...';
+    status.className = 'feedback__status';
+
+    const formData = new FormData(form);
+
+    try {
+      const res = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        body: formData,
+        headers: { 'Accept': 'application/json' }
+      });
+      const json = await res.json();
+
+      if (json.success) {
+        status.textContent = 'Спасибо! Отзыв отправлен.';
+        status.className = 'feedback__status success';
+        form.reset();
+      } else {
+        status.textContent = json.message || 'Ошибка отправки.';
+        status.className = 'feedback__status error';
+      }
+    } catch (err) {
+      status.textContent = 'Ошибка сети. Попробуйте ещё раз.';
+      status.className = 'feedback__status error';
+    }
+  });
+});
+/* ================= ПОКАЗ МЕНЮ ПОСЛЕ HERO ================= */
+document.addEventListener('DOMContentLoaded', function () {
+  const topbar = document.querySelector('.topbar');
+  const hero = document.querySelector('.hero');
+  if (!topbar || !hero) return;
+
+  // Порог: высота Hero минус 100px (чтобы меню появилось чуть раньше)
+  function updateTopbar() {
+    const threshold = hero.offsetHeight - 100;
+    if (window.scrollY > threshold) {
+      topbar.classList.add('is-visible');
+    } else {
+      topbar.classList.remove('is-visible');
+    }
+  }
+
+  window.addEventListener('scroll', updateTopbar, { passive: true });
+  updateTopbar(); // проверить сразу при загрузке (если страница открыта не с начала)
+});
+
+/* ================= jQuery-блок (по заданию) ================= */
+$(document).ready(function () {
+
+  // 1. Плавный скролл по ссылкам-якорям (меню, кнопки "Смотреть кейсы" и т.п.)
+  $('a[href^="#"]').on('click', function (e) {
+    var target = $(this.hash);
+    if (target.length) {
+      e.preventDefault();
+      $('html, body').animate({
+        scrollTop: target.offset().top
+      }, 300);
+    }
+  });
+
+  // 2. Подсветка пунктов десктопного меню при наведении (пример работы с .css())
+  $('.topnav__link').on('mouseenter', function () {
+    $(this).css('color', '#FF2A8D');
+  }).on('mouseleave', function () {
+    $(this).css('color', '');
+  });
+
+  // 3. При клике на бургер — переключаем класс через jQuery (дублирует ваш vanilla-код, но через jQuery)
+  $('#burger').on('click', function () {
+    $('#menu').toggleClass('is-open');
+    $(this).toggleClass('is-open');
+  });
+
+});
+  </script>
+
+
+</body>
+</html>
